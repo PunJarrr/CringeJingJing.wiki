@@ -1,6 +1,2 @@
-## Survival
-### Economy
-
-
-## Creative
-### Plot
+### Survival
+### Creative
