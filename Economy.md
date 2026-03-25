@@ -1,8 +1,8 @@
 ## Currency
 
-1 diamond = $100
+### 1 diamond = $100
 
-## Chest shops
+## Chest shop
 
 ### Creating shop
 
@@ -20,10 +20,17 @@
 
 ![result](https://i.imgur.com/eZe8AvC.png)
 
-_A person can buy 64 diamonds for 10 dollars and sell them back for 5 dollars from Phoenix616_
+> _A person can buy 64 diamonds for 10 dollars and sell them back for 5 dollars from Phoenix616_
 
 ### Using shops
 
 Right-click the sign to buy, left-click to sell.
+
+### Commands
+
+* `/iinfo` - Get information about the item in your hand
+* `/iinfo <id/name>` - Get information about the item with the given id or name
+* `/sinfo` - Get information about the looked-at shop
+* `/cstoggle` - Toggle buy and sell notificiation messages
 
 ## Auction
