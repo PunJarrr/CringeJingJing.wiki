@@ -33,4 +33,15 @@ Right-click the sign to buy, left-click to sell.
 * `/sinfo` - Get information about the looked-at shop
 * `/cstoggle` - Toggle buy and sell notificiation messages
 
+### VAT
+
+A **7% VAT** is applied to all shop purchases.
+
 ## Auction
+
+> _Coming soon!_
+
+## Commands
+
+* `/bal` - Check your balance
+* `/pay <player> <amount>` - Send money to another player _(3% fee applies)_
