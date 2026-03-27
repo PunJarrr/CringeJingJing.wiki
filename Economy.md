@@ -1,10 +1,21 @@
-## Currency
+## 💵 Currency
 
 ### 1 diamond = $100
 
-## Chest shop
+## 🏦 Bank
 
-### Creating shop
+### 💻 Commands
+
+* `/bal` - Check your balance
+* `/pay <player> <amount>` - Send money to another player _(3% fee applies)_
+
+## 🏪 Chest shop
+
+### 📍 Shop Location
+
+Chest shops can **only be created in the mall**.
+
+### 🛠️ Creating shop
 
 1. Place a sign on a chest (for example, above it)
 2. On the sign, write:
@@ -22,26 +33,32 @@
 
 > _A person can buy 64 diamonds for 10 dollars and sell them back for 5 dollars from Phoenix616_
 
-### Using shops
+### 🛒 Using shops
 
-Right-click the sign to buy, left-click to sell.
+* Right-click the sign to **buy**
+* Left-click to **sell**
 
-### Commands
+### ⚙️ Commands
 
 * `/iinfo` - Get information about the item in your hand
 * `/iinfo <id/name>` - Get information about the item with the given id or name
 * `/sinfo` - Get information about the looked-at shop
 * `/cstoggle` - Toggle buy and sell notificiation messages
 
-### VAT
+### 🧾 VAT
 
 A **7% VAT** is applied to all shop purchases.
 
-## Auction
+## 🏬 The mall
+
+### 🧾 Shop Rent
+
+* Different shop plots may have different rent depending on location
+* Rent must be paid regularly
+* If rent is not paid:
+  1. Shop will be **temporarily disabled**
+  2. After a grace period, the shop may be **removed**
+
+## 🏷️ Auction
 
 > _Coming soon!_
-
-## Commands
-
-* `/bal` - Check your balance
-* `/pay <player> <amount>` - Send money to another player _(3% fee applies)_
