@@ -13,7 +13,7 @@
 
 ### 📍 Shop Location
 
-Chest shops can **only be created in the mall**.
+Chest shops can **only be created in official mall/market**.
 
 ### 🛠️ Creating shop
 
